@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | EAGLOPEN Science & Technology Org</title>
+    <meta
+      name="description"
+      content="EAGLOPEN is a science and technology organization founded at Adama Science and Technology University, empowering Ethiopia's most talented youth through elite training, research, and partnerships."
+    />
+
+    <!-- =====font-awesome link====== -->
+    <script
+      src="https://kit.fontawesome.com/bc43529ae8.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
+    <link rel="stylesheet" href="assets/css/programs.css" />
+    <link rel="stylesheet" href="assets/css/algolab.css" />
+    <link rel="stylesheet" href="assets/css/research.css" />
+    <link rel="stylesheet" href="assets/css/community.css" />
+    <link rel="stylesheet" href="assets/css/media.css" />
+    <link rel="stylesheet" href="assets/css/contact.css" />
+    <link rel="stylesheet" href="assets/css/responsiveness.css" />
+    <link rel="stylesheet" href="assets/css/animations-final.css" />
+  </head>
+  <body>
+    <!--------------HEADER -------------->
+    <header class="main-header fade-in">
+      <div class="container">
+        <div class="logo">
+          <img src="assets/images/hero/logo.jpg" alt="EAGLOPEN Logo" />
+          <span>EAGLOPEN</span>
+        </div>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+
+            <!-- ABOUT as a dropdown-->
+            <li class="dropdown">
+              <a href="about.html"
+                >ABOUT
+                <span class="dropdown-icon">
+                  <i class="fa-solid fa-chevron-down"></i> </span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="about.html#who-we-are">Who We Are</a></li>
+                <li><a href="about.html#vision-mission">Vision & Mission</a></li>
+                <li><a href="about.html#founder">Founders Message</a></li>
+              </ul>
+            </li>
+
+            <!-- PROGRAMS as a dropdown-->
+            <li class="dropdown">
+              <a href="programs.html"
+                >PROGRAMS
+                <span class="dropdown-icon">
+                  <i class="fa-solid fa-chevron-down"></i> </span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="programs.html">Overview</a></li>
+                <li><a href="algolab.html">AlgoLab</a></li>
+                <li><a href="#">AI & ML</a></li>
+              </ul>
+            </li>
+
+            <!-- ALGOLAB as a dropdown-->
+            <li class="dropdown">
+              <a href="algolab.html"
+                >ALGOLAB
+                <span class="dropdown-icon">
+                  <i class="fa-solid fa-chevron-down"></i> </span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="algolab.html">Overview</a></li>
+                <li><a href="#">Curriculum</a></li>
+                <li><a href="#">Application</a></li>
+              </ul>
+            </li>
+
+            <li><a href="research.html">RESEARCH</a></li>
+
+            <li><a href="community.html">COMMUNITY</a></li>
+            <li><a href="media.html">MEDIA</a></li>
+            <li><a href="news.html">NEWS</a></li>
+            <li><a href="contact.html" class="cta-btn">CONTACT</a></li>
+          </ul>
+        </nav>
+
+        <!-- Mobile menu button -->
+        <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile navigation -->
+    <nav class="mobile-nav">
+      <div class="mobile-nav-header">
+        <div class="logo">
+          <img src="assets/images/hero/logo.jpg" alt="EAGLOPEN Logo" />
+          <span>EAGLOPEN</span>
+        </div>
+        <button class="mobile-nav-close" aria-label="Close mobile menu">
+          ×
+        </button>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- ABOUT as a dropdown-->
+        <li class="dropdown">
+          <a href="about.html">About
+            <span class="dropdown-icon">
+              <i class="fa-solid fa-chevron-down"></i> </span
+          ></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html#who-we-are">Who We Are</a></li>
+            <li><a href="about.html#vision-mission">Vision & Mission</a></li>
+            <li><a href="about.html#founder">Founders Message</a></li>
+          </ul>
+        </li>
+
+        <!-- PROGRAMS as a dropdown-->
+        <li class="dropdown">
+          <a href="programs.html">Programs
+            <span class="dropdown-icon">
+              <i class="fa-solid fa-chevron-down"></i> </span
+          ></a>
+          <ul class="dropdown-menu">
+            <li><a href="programs.html">Overview</a></li>
+            <li><a href="algolab.html">AlgoLab</a></li>
+            <li><a href="#">AI & ML</a></li>
+          </ul>
+        </li>
+
+        <!-- ALGOLAB as a dropdown-->
+        <li class="dropdown">
+          <a href="algolab.html">AlgoLab
+            <span class="dropdown-icon">
+              <i class="fa-solid fa-chevron-down"></i> </span
+          ></a>
+          <ul class="dropdown-menu">
+            <li><a href="algolab.html">Overview</a></li>
+            <li><a href="#">Curriculum</a></li>
+            <li><a href="#">Application</a></li>
+          </ul>
+        </li>
+
+        <li><a href="research.html">Research</a></li>
+
+        <li><a href="community.html">Community</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html" class="cta-btn">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- ================= ABOUT HERO ================= -->
+      <section class="about-hero" aria-labelledby="about-hero-title">
+        <img
+          class="about-hero-img"
+          src="assets/images/programs/program1.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="about-hero-overlay">
+          <div class="container about-hero-content">
+            <p class="about-hero-eyebrow">
+              <span class="about-hero-eyebrow-dot" aria-hidden="true"></span>
+              About EAGLOPEN
+            </p>
+            <h1 id="about-hero-title">
+              Three Years.<br />
+              One Mission.
+            </h1>
+            <p class="about-hero-sub">
+              Building Ethiopia&apos;s next generation of scientists and
+              engineers — from a school-based initiative to a nationally
+              recognized science and technology organization.
+            </p>
+            <div class="about-hero-actions">
+              <a href="#who-we-are" class="btn-primary">Discover Our Story</a>
+              <a href="#founder" class="about-hero-link"
+                >Message from the Founder
+                <i class="fa-solid fa-arrow-down" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Impact stat band overlapping hero bottom -->
+        <div class="about-stats-band">
+          <div class="container">
+            <dl class="about-stats-grid stagger-children">
+              <div class="about-stat">
+                <dt>Years of Impact</dt>
+                <dd><span data-count="3">0</span></dd>
+              </div>
+              <div class="about-stat">
+                <dt>National Competition</dt>
+                <dd><span data-count="1" data-prefix="#">#0</span><small>st Place, 2024</small></dd>
+              </div>
+              <div class="about-stat">
+                <dt>University Partnership</dt>
+                <dd class="about-stat-text">ASTU</dd>
+              </div>
+              <div class="about-stat">
+                <dt>Flagship Program</dt>
+                <dd class="about-stat-text">AlgoLab</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= WHO WE ARE ================= -->
+      <section class="about-story" id="who-we-are" aria-labelledby="who-we-are-title">
+        <div class="container about-story-grid">
+          <div class="about-story-aside slide-in-left">
+            <p class="about-eyebrow">Who We Are</p>
+            <h2 id="who-we-are-title" class="about-heading">
+              A serious science &amp; technology organization — not a school
+              club.
+            </h2>
+            <div class="about-story-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-story-body slide-in-right">
+            <p class="about-lead">
+              EAGLOPEN was founded at Adama Science and Technology University
+              with a clear mission: to identify exceptionally talented youth
+              and prepare them for leadership in science, technology, and
+              innovation.
+            </p>
+            <p>
+              Led by student-innovator Lencho Taye, we advance exceptional
+              students through elite training, cutting-edge research, and
+              strategic partnerships with institutions worldwide. What began as
+              a school-based initiative has grown into a nationally recognized
+              program shaping the future of Ethiopian and African talent.
+            </p>
+            <p>
+              Through years of consistent effort, mentorship, and
+              collaboration, EAGLOPEN has built a platform where ambition meets
+              opportunity — enabling students to go beyond traditional
+              academics and engage deeply with programming, algorithms,
+              artificial intelligence, and emerging technologies.
+            </p>
+
+            <ul class="about-pillars stagger-children">
+              <li class="about-pillar">
+                <span class="about-pillar-icon" aria-hidden="true"
+                  ><i class="fa-solid fa-magnifying-glass"></i
+                ></span>
+                <div>
+                  <h3>Identify</h3>
+                  <p>Exceptional talent, found early and nurtured seriously.</p>
+                </div>
+              </li>
+              <li class="about-pillar">
+                <span class="about-pillar-icon" aria-hidden="true"
+                  ><i class="fa-solid fa-graduation-cap"></i
+                ></span>
+                <div>
+                  <h3>Train</h3>
+                  <p>Elite, structured education in algorithms, AI, and research.</p>
+                </div>
+              </li>
+              <li class="about-pillar">
+                <span class="about-pillar-icon" aria-hidden="true"
+                  ><i class="fa-solid fa-rocket"></i
+                ></span>
+                <div>
+                  <h3>Launch</h3>
+                  <p>Globally competitive innovators who lead and give back.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VISION & MISSION ================= -->
+      <section
+        class="about-vm"
+        id="vision-mission"
+        aria-labelledby="vision-mission-title"
+      >
+        <div class="container">
+          <div class="about-section-head fade-in">
+            <p class="about-eyebrow">Our Direction</p>
+            <h2 id="vision-mission-title" class="about-heading">
+              Vision &amp; Mission
+            </h2>
+          </div>
+
+          <div class="about-vm-grid">
+            <article class="about-vm-card slide-in-left">
+              <span class="about-vm-icon" aria-hidden="true"
+                ><i class="fa-solid fa-eye"></i
+              ></span>
+              <h3>Our Vision</h3>
+              <p>
+                To become one of Africa&apos;s leading science and technology
+                organizations, cultivating globally competitive innovators who
+                drive meaningful change across industries and societies.
+              </p>
+            </article>
+
+            <article class="about-vm-card about-vm-card-accent slide-in-right">
+              <span class="about-vm-icon" aria-hidden="true"
+                ><i class="fa-solid fa-bullseye"></i
+              ></span>
+              <h3>Our Mission</h3>
+              <p>
+                To deliver elite, accessible, and impact-driven education in
+                science and technology by identifying talent early, fostering
+                excellence, and building strong partnerships with academic and
+                technological institutions.
+              </p>
+            </article>
+          </div>
+
+          <ul class="about-values stagger-children" aria-label="Our values">
+            <li class="about-value">
+              <i class="fa-solid fa-medal" aria-hidden="true"></i>
+              <span>Excellence</span>
+            </li>
+            <li class="about-value">
+              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+              <span>Integrity</span>
+            </li>
+            <li class="about-value">
+              <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+              <span>Curiosity</span>
+            </li>
+            <li class="about-value">
+              <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+              <span>Impact</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= FOUNDER MESSAGE ================= -->
+      <section class="founder-message" id="founder" aria-labelledby="founder-title">
+        <div class="container">
+          <div class="founder-decorative-bg" aria-hidden="true">
+            <div class="founder-blur-circle blur-circle-1"></div>
+            <div class="founder-blur-circle blur-circle-2"></div>
+            <div class="founder-grid-lines"></div>
+          </div>
+
+          <div class="about-section-head fade-in">
+            <p class="about-eyebrow">Leadership</p>
+            <h2 id="founder-title" class="about-heading">
+              A Message from the Founder
+            </h2>
+          </div>
+
+          <div class="founder-executive-layout">
+            <div class="founder-portrait-wrapper slide-in-left">
+              <div class="founder-portrait-card">
+                <div class="founder-portrait-glow"></div>
+                <img
+                  src="assets/images/about/lenisuit.jpg"
+                  alt="Lencho Taye, Founder and Executive Director of EAGLOPEN"
+                  class="founder-portrait"
+                />
+              </div>
+              <div class="founder-info">
+                <h3>Lencho Taye</h3>
+                <p class="founder-title">Founder &amp; Executive Director</p>
+                <p class="founder-org">
+                  EAGLOPEN Science and Technology Organization
+                </p>
+              </div>
+            </div>
+
+            <div class="founder-message-card slide-in-right">
+              <span class="founder-quote-mark" aria-hidden="true"
+                ><i class="fa-solid fa-quote-left"></i
+              ></span>
+              <div class="founder-message-content">
+                <p>
+                  EAGLOPEN was founded on the belief that
+                  <span class="founder-highlight">talent</span> exists
+                  everywhere, but
+                  <span class="founder-highlight">opportunity</span> does not.
+                  Our goal has always been to close that gap by creating
+                  environments where curiosity, discipline, and ambition are
+                  transformed into real-world impact.
+                </p>
+                <p>
+                  Through initiatives like EAGLOPEN AlgoLab, we are not only
+                  teaching <span class="founder-highlight">programming</span>
+                  and <span class="founder-highlight">algorithms</span> — we
+                  are shaping mindsets, building confidence, and preparing the
+                  next generation of African
+                  <span class="founder-highlight">innovators</span> to compete
+                  and lead globally.
+                </p>
+                <p>
+                  We believe in the power of
+                  <span class="founder-highlight">education</span> to transform
+                  lives and communities. By investing in
+                  <span class="founder-highlight">students</span> today, we are
+                  building the foundation for Africa&apos;s technological
+                  leadership in the future.
+                </p>
+              </div>
+              <div class="founder-signature">
+                <div class="signature-line"></div>
+                <p class="signature-text">
+                  <span class="signature-name">Lencho Taye</span>
+                  <span class="signature-role"
+                    >Founder &amp; Executive Director</span
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= JOURNEY TIMELINE ================= -->
+      <section class="about-journey" aria-labelledby="journey-title">
+        <div class="container">
+          <div class="about-section-head about-section-head-inverse fade-in">
+            <p class="about-eyebrow about-eyebrow-gold">Our Journey</p>
+            <h2 id="journey-title" class="about-heading">
+              From Initiative to Institution
+            </h2>
+          </div>
+
+          <ol class="about-timeline">
+            <li class="about-timeline-item slide-in-left">
+              <div class="about-timeline-marker" aria-hidden="true">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <div class="about-timeline-content">
+                <p class="about-timeline-phase">The Beginning</p>
+                <h3>Founded as a School-Based Initiative</h3>
+                <p>
+                  EAGLOPEN began with a simple conviction — that exceptional
+                  Ethiopian talent deserved a serious platform for science and
+                  technology.
+                </p>
+              </div>
+            </li>
+            <li class="about-timeline-item slide-in-left">
+              <div class="about-timeline-marker" aria-hidden="true">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <div class="about-timeline-content">
+                <p class="about-timeline-phase">Building Momentum</p>
+                <h3>Two Years of Structured Tech Education</h3>
+                <p>
+                  Consistent, structured training for student communities laid
+                  the foundation for everything that followed.
+                </p>
+              </div>
+            </li>
+            <li class="about-timeline-item slide-in-left">
+              <div class="about-timeline-marker" aria-hidden="true">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div class="about-timeline-content">
+                <p class="about-timeline-phase">National Recognition</p>
+                <h3>First Place &amp; Partnership with ASTU</h3>
+                <p>
+                  National recognition — including first place at the National
+                  Science and Engineering Competition — and a formal
+                  partnership with Adama Science and Technology University.
+                </p>
+              </div>
+            </li>
+            <li class="about-timeline-item slide-in-left">
+              <div class="about-timeline-marker" aria-hidden="true">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <div class="about-timeline-content">
+                <p class="about-timeline-phase">Today &amp; Beyond</p>
+                <h3>Launch of EAGLOPEN AlgoLab</h3>
+                <p>
+                  An elite program for national talent — training the next
+                  generation of African innovators in algorithms, programming,
+                  and artificial intelligence.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT CTA ================= -->
+      <section class="about-cta fade-in" aria-labelledby="about-cta-title">
+        <div class="container about-cta-content">
+          <p class="about-eyebrow about-eyebrow-gold">Get Involved</p>
+          <h2 id="about-cta-title">Join Us in Shaping the Future</h2>
+          <p>
+            Be part of a growing movement redefining science and technology
+            education in Africa.
+          </p>
+          <div class="about-cta-actions">
+            <a href="contact.html" class="btn-primary">Contact EAGLOPEN</a>
+            <a href="programs.html" class="about-cta-secondary"
+              >Explore Our Programs
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+<footer class="main-footer" aria-labelledby="footer-heading">
+      <div class="footer-signal" aria-hidden="true">
+        <span>Science</span><span>Technology</span><span>Open inquiry</span>
+      </div>
+      <div class="container footer-shell">
+        <section class="footer-opening">
+          <p class="footer-kicker">The next question starts here</p>
+          <h2 id="footer-heading">Build what<br />moves us <em>forward.</em></h2>
+          <a class="footer-cta" href="contact.html">
+            <span>Start a conversation</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </section>
+
+        <div class="footer-directory">
+          <div class="footer-identity">
+            <a class="footer-wordmark" href="index.html" aria-label="EAGLOPEN home">EAGLOPEN</a>
+            <p>Advancing Ethiopian science through rigorous research, elite training, and life-saving innovation.</p>
+            <p class="footer-origin"><span aria-hidden="true"></span>ASTU · Adama, Ethiopia</p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <div class="footer-nav-group">
+              <h3>Explore</h3>
+              <ul>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="algolab.html">AlgoLab</a></li>
+              </ul>
+            </div>
+            <div class="footer-nav-group">
+              <h3>Organization</h3>
+              <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="media.html">Media</a></li>
+              </ul>
+            </div>
+          </nav>
+
+          <div class="footer-contact">
+            <h3>Direct line</h3>
+            <a class="footer-email" href="mailto:info@eaglopen.org">info@eaglopen.org</a>
+            <p>For research, programs, media, and institutional collaboration.</p>
+            <p class="footer-social-note">Social channels <span>coming soon</span></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 EAGLOPEN Science &amp; Technology Organization</p>
+          <p>Built at ASTU · Open to the world</p>
+          <a href="index.html" aria-label="Return to EAGLOPEN home">Return to origin <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/animations.js"></script>
+    
+  </body>
+</html>
+<!-- FABLE 5: I FINISHED THIS FILE -->

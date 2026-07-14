@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EAGLOPEN — Science & Technology Organization</title>
+    <meta
+      name="description"
+      content="EAGLOPEN is a student-founded science and technology organization at ASTU — advancing Ethiopian science through rigorous research, elite training, and life-saving innovation."
+    />
+
+    <!-- Typography (homepage) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- =====font-awesome link====== -->
+    <script
+      src="https://kit.fontawesome.com/bc43529ae8.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
+    <link rel="stylesheet" href="assets/css/programs.css" />
+    <link rel="stylesheet" href="assets/css/algolab.css" />
+    <link rel="stylesheet" href="assets/css/gravitylab.css" />
+    <link rel="stylesheet" href="assets/css/research.css" />
+    <link rel="stylesheet" href="assets/css/community.css" />
+    <link rel="stylesheet" href="assets/css/media.css" />
+    <link rel="stylesheet" href="assets/css/contact.css" />
+    <link rel="stylesheet" href="assets/css/responsiveness.css" />
+    <link rel="stylesheet" href="assets/css/animations-final.css" />
+  </head>
+  <body class="home">
+    <!--------------HEADER -------------->
+    <header class="main-header fade-in">
+      <div class="container">
+        <div class="logo">
+          <img src="assets/images/hero/logo.jpg" alt="EAGLOPEN Logo" />
+          <span>EAGLOPEN</span>
+        </div>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+
+            <!-- ABOUT as a dropdown-->
+            <li class="dropdown">
+              <a href="about.html"
+                >ABOUT
+                <span class="dropdown-icon">
+                  <i class="fa-solid fa-chevron-down"></i> </span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="about.html">Who We Are</a></li>
+                <li><a href="#">Vision & Mission</a></li>
+                <li><a href="#">Founders Message</a></li>
+              </ul>
+            </li>
+
+            <!-- PROGRAMS as a dropdown-->
+            <li class="dropdown">
+              <a href="programs.html"
+                >PROGRAMS
+                <span class="dropdown-icon">
+                  <i class="fa-solid fa-chevron-down"></i> </span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="programs.html">Overview</a></li>
+                <li><a href="algolab.html">AlgoLab</a></li>
+                <li><a href="#">AI & ML</a></li>
+              </ul>
+            </li>
+
+            <!-- ALGOLAB as a dropdown-->
+            <li class="dropdown">
+              <a href="algolab.html"
+                >ALGOLAB
+                <span class="dropdown-icon">
+                  <i class="fa-solid fa-chevron-down"></i> </span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="algolab.html">Overview</a></li>
+                <li><a href="#">Curriculum</a></li>
+                <li><a href="#">Application</a></li>
+              </ul>
+            </li>
+
+            <li><a href="research.html">RESEARCH</a></li>
+
+            <li><a href="community.html">COMMUNITY</a></li>
+            <li><a href="media.html">MEDIA</a></li>
+            <li><a href="news.html">NEWS</a></li>
+            <li><a href="contact.html" class="cta-btn">CONTACT</a></li>
+          </ul>
+        </nav>
+
+        <!-- Mobile menu button -->
+        <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile navigation -->
+    <nav class="mobile-nav">
+      <div class="mobile-nav-header">
+        <div class="logo">
+          <img src="assets/images/hero/logo.jpg" alt="EAGLOPEN Logo" />
+          <span>EAGLOPEN</span>
+        </div>
+        <button class="mobile-nav-close" aria-label="Close mobile menu">
+          ×
+        </button>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <!-- ABOUT as a dropdown-->
+        <li class="dropdown">
+          <a href="about.html">About
+            <span class="dropdown-icon">
+              <i class="fa-solid fa-chevron-down"></i> </span
+          ></a>
+          <ul class="dropdown-menu">
+            <li><a href="about.html">Who We Are</a></li>
+            <li><a href="#">Vision & Mission</a></li>
+            <li><a href="#">Founders Message</a></li>
+          </ul>
+        </li>
+
+        <!-- PROGRAMS as a dropdown-->
+        <li class="dropdown">
+          <a href="programs.html">Programs
+            <span class="dropdown-icon">
+              <i class="fa-solid fa-chevron-down"></i> </span
+          ></a>
+          <ul class="dropdown-menu">
+            <li><a href="programs.html">Overview</a></li>
+            <li><a href="algolab.html">AlgoLab</a></li>
+            <li><a href="#">AI & ML</a></li>
+          </ul>
+        </li>
+
+        <!-- ALGOLAB as a dropdown-->
+        <li class="dropdown">
+          <a href="algolab.html">AlgoLab
+            <span class="dropdown-icon">
+              <i class="fa-solid fa-chevron-down"></i> </span
+          ></a>
+          <ul class="dropdown-menu">
+            <li><a href="algolab.html">Overview</a></li>
+            <li><a href="#">Curriculum</a></li>
+            <li><a href="#">Application</a></li>
+          </ul>
+        </li>
+
+        <li><a href="research.html">Research</a></li>
+
+        <li><a href="community.html">Community</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html" class="cta-btn">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero-section" aria-label="EAGLOPEN introduction">
+      <div class="hero-slider">
+        <div class="hero-slide active">
+          <img
+            class="hero-slide-img"
+            src="assets/images/programs/program1.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="hero-overlay">
+            <div class="container hero-content">
+              <span class="hero-eyebrow">
+                <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+                Science &amp; Technology Organization · ASTU
+              </span>
+              <h1>Advancing Ethiopian Science Through Rigorous Research</h1>
+              <p>
+                A student-founded science and technology organization at ASTU —
+                building life-saving medical devices, training elite
+                technologists, and earning global recognition.
+              </p>
+              <div class="hero-buttons">
+                <a href="research.html" class="btn-primary hero-cta-glow"
+                  >Explore Our Research
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+                <a href="algolab.html" class="btn-ghost">AlgoLab Program</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide">
+          <img
+            class="hero-slide-img"
+            src="assets/images/programs/program2.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="hero-overlay">
+            <div class="container hero-content">
+              <span class="hero-eyebrow">
+                <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+                Talent Development
+              </span>
+              <h1>Training the Next Generation of African Technologists</h1>
+              <p>
+                From competitive programming to AI and aerospace — EAGLOPEN
+                identifies exceptional talent and prepares them to compete
+                globally.
+              </p>
+              <div class="hero-buttons">
+                <a href="programs.html" class="btn-primary hero-cta-glow"
+                  >Our Programs
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide">
+          <img
+            class="hero-slide-img"
+            src="assets/images/programs/program3.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="hero-overlay">
+            <div class="container hero-content">
+              <span class="hero-eyebrow">
+                <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+                Flagship Program
+              </span>
+              <h1>AlgoLab — Where Ethiopia&apos;s Brightest Meet World-Class Training</h1>
+              <p>
+                A selective national program admitting fewer than 35 students
+                across Ethiopia for elite training in algorithms and AI.
+              </p>
+              <div class="hero-buttons">
+                <a href="algolab.html" class="btn-primary hero-cta-glow"
+                  >Discover AlgoLab
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide">
+          <img
+            class="hero-slide-img"
+            src="assets/images/programs/program4.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="hero-overlay">
+            <div class="container hero-content">
+              <span class="hero-eyebrow">
+                <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+                Global Recognition
+              </span>
+              <h1>Built at ASTU. Recognized Globally.</h1>
+              <p>
+                Founded by an innovator with international scholarships (MIPT,
+                IIT) and NASA-connected mentorship — transforming ideas into
+                impact.
+              </p>
+              <div class="hero-buttons">
+                <a href="about.html" class="btn-primary hero-cta-glow"
+                  >Our Story
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide navigation -->
+      <div class="hero-nav container" aria-label="Hero slides navigation">
+        <div class="hero-dots" role="tablist">
+          <button class="hero-dot active" aria-label="Slide 1" data-slide="0"></button>
+          <button class="hero-dot" aria-label="Slide 2" data-slide="1"></button>
+          <button class="hero-dot" aria-label="Slide 3" data-slide="2"></button>
+          <button class="hero-dot" aria-label="Slide 4" data-slide="3"></button>
+        </div>
+        <a class="hero-scroll-cue" href="#pillars" aria-label="Scroll to content">
+          <span>Scroll</span>
+          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== PILLARS STRIP ===== -->
+    <section class="hero-features" id="pillars" aria-label="What defines EAGLOPEN">
+      <div class="container">
+        <div class="feature-grid stagger-children">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-rocket" aria-hidden="true"></i>
+            </div>
+            <h3>Innovative Programs</h3>
+            <p>
+              Delivering cutting-edge STEM and technology programs that empower
+              the next generation.
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+            </div>
+            <h3>Research Driven</h3>
+            <p>
+              Leveraging data, research, and innovation to solve real-world
+              challenges.
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-bullseye" aria-hidden="true"></i>
+            </div>
+            <h3>Mission Focused</h3>
+            <p>
+              Building solutions with purpose, impact, and long-term
+              sustainability.
+            </p>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon">
+              <i class="fas fa-brain" aria-hidden="true"></i>
+            </div>
+            <h3>AI &amp; Future Tech</h3>
+            <p>
+              Driving innovation through artificial intelligence, robotics, and
+              advanced computing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHAT WE DO ===== -->
+    <section class="services fade-in" aria-label="What we do">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Our Focus Areas</span>
+          <h2 class="section-title">What We Do</h2>
+          <p class="section-sub">
+            Four disciplines, one mission — turning exceptional Ethiopian
+            talent into world-class scientists and engineers.
+          </p>
+        </div>
+
+        <div class="services-grid stagger-children">
+          <a href="algolab.html" class="service-card">
+            <span class="service-index" aria-hidden="true">01</span>
+            <div class="service-icon">
+              <i class="fas fa-code" aria-hidden="true"></i>
+            </div>
+            <h3>Programming &amp; Algorithms</h3>
+            <p>
+              Intensive training focused on problem-solving, data structures,
+              and competitive programming.
+            </p>
+            <span class="service-link"
+              >Learn more
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+            ></span>
+          </a>
+
+          <a href="programs.html" class="service-card">
+            <span class="service-index" aria-hidden="true">02</span>
+            <div class="service-icon">
+              <i class="fas fa-microchip" aria-hidden="true"></i>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>
+              Foundations of machine learning, AI thinking, and real-world
+              applications.
+            </p>
+            <span class="service-link"
+              >Learn more
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+            ></span>
+          </a>
+
+          <a href="programs.html" class="service-card">
+            <span class="service-index" aria-hidden="true">03</span>
+            <div class="service-icon">
+              <i class="fas fa-satellite" aria-hidden="true"></i>
+            </div>
+            <h3>Aerospace Foundations</h3>
+            <p>
+              Early-stage aerospace education for ambitious future engineers.
+            </p>
+            <span class="service-link"
+              >Learn more
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+            ></span>
+          </a>
+
+          <a href="community.html" class="service-card">
+            <span class="service-index" aria-hidden="true">04</span>
+            <div class="service-icon">
+              <i class="fas fa-users" aria-hidden="true"></i>
+            </div>
+            <h3>Youth Tech Empowerment</h3>
+            <p>
+              National initiatives to inspire, mentor, and elevate talented
+              youth.
+            </p>
+            <span class="service-link"
+              >Learn more
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+            ></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GRAVITYLAB — AEROSPACE PLAYGROUND ===== -->
+    <section class="gravity-lab fade-in" id="gravitylab" aria-labelledby="gl-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow section-eyebrow-inverse">Aerospace Science &middot; Interactive</span>
+          <h2 class="section-title" id="gl-title">EAGLOPEN GravityLab</h2>
+          <p class="section-sub">
+            Reading about gravity is one thing. Feeling it is another. Drop the
+            EAGLOPEN emblem onto six worlds &mdash; then leave the surface
+            entirely and survey the Solar System.
+          </p>
+        </div>
+
+        <div class="gl-console fade-in">
+          <div class="al-terminal-bar">
+            <span class="al-terminal-dot" aria-hidden="true"></span>
+            <span class="al-terminal-dot" aria-hidden="true"></span>
+            <span class="al-terminal-dot" aria-hidden="true"></span>
+            <span class="al-terminal-title" id="gl-console-title">mission_touchdown.py &mdash; MOON</span>
+            <span class="gl-mode-pill" id="gl-mode-pill" aria-hidden="true">MODE: SURFACE</span>
+          </div>
+
+          <div class="gl-body">
+            <div class="gl-controls">
+              <div class="gl-worlds" role="group" aria-label="Choose a world to land on">
+                <button type="button" class="gl-world is-active" data-world="moon">Moon</button>
+                <button type="button" class="gl-world" data-world="mars">Mars</button>
+                <button type="button" class="gl-world" data-world="earth">Earth</button>
+                <button type="button" class="gl-world" data-world="titan">Titan</button>
+                <button type="button" class="gl-world" data-world="europa">Europa</button>
+                <button type="button" class="gl-world" data-world="jupiter">Jupiter</button>
+              </div>
+              <div class="gl-actions">
+                <button type="button" class="gl-btn gl-btn-orbit" id="gl-orbit-toggle">
+                  <i class="fas fa-satellite" aria-hidden="true"></i> Solar System
+                </button>
+                <button type="button" class="gl-btn gl-btn-drop" id="gl-drop">
+                  <i class="fas fa-arrow-down" aria-hidden="true"></i> Drop
+                </button>
+              </div>
+            </div>
+
+            <div class="gl-stage-wrap">
+              <canvas
+                class="gl-canvas"
+                id="gl-canvas"
+                role="img"
+                aria-label="Gravity simulation: the EAGLOPEN emblem descending onto the Moon."
+              ></canvas>
+
+              <div class="gl-hud" aria-hidden="true">
+                <div class="gl-hud-title">Descent Telemetry</div>
+                <div>body: <strong id="gl-hud-body">MOON</strong></div>
+                <div>gravity: <strong id="gl-hud-g">1.62 m/s&sup2;</strong></div>
+                <div>altitude: <strong id="gl-hud-alt">&mdash;</strong></div>
+                <div>velocity: <strong id="gl-hud-vel">&mdash;</strong></div>
+                <div>mission clock: <strong id="gl-hud-time">&mdash;</strong></div>
+              </div>
+
+              <div class="gl-result" id="gl-result" aria-hidden="true">
+                <span class="gl-result-badge" id="gl-result-badge">TOUCHDOWN</span>
+                <div id="gl-result-text"></div>
+              </div>
+
+              <button type="button" class="gl-btn gl-btn-drop gl-land" id="gl-land">
+                <i class="fas fa-rocket" aria-hidden="true"></i> Begin Descent
+              </button>
+
+              <span class="gl-hint" id="gl-hint">
+                tap anywhere to drop &middot; grab the emblem to fling it
+              </span>
+            </div>
+
+            <div class="gl-footer">
+              <div class="gl-gmeter" aria-hidden="true">
+                <div class="gl-gmeter-track">
+                  <div class="gl-gmeter-fill" id="gl-gmeter-fill"></div>
+                  <span class="gl-gmeter-earth" style="left: 37.7%"></span>
+                </div>
+                <span class="gl-gmeter-label" id="gl-gmeter-label">g: <strong>1.62 m/s&sup2;</strong></span>
+              </div>
+              <span class="gl-status" id="gl-status" aria-live="polite">standing by&hellip;</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gl-fact fade-in" aria-live="polite">
+          <i class="fas fa-satellite-dish" aria-hidden="true"></i>
+          <p id="gl-fact-text">
+            The Moon&apos;s gravity is just <strong>0.17&times; Earth&apos;s</strong>.
+            With no atmosphere to slow it down, the EAGLOPEN capsule falls in
+            perfect silence.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EAGLOPEN 2026 STARTUP TEAM ===== -->
+    <section class="home-news-spotlight fade-in" aria-label="Latest announcement">
+      <div class="container">
+        <div class="home-news-card">
+          <div class="home-news-image">
+            <img
+              src="assets/images/media/news1.png"
+              alt="EAGLOPEN 2026 startup team collaborating in an innovation lab"
+            />
+            <span class="home-news-badge">Latest News</span>
+          </div>
+          <div class="home-news-content">
+            <span class="news-meta">July 2026 · Announcement</span>
+            <h2>EAGLOPEN 2026 Startup Team Formed</h2>
+            <p>
+              We have started, formed, and selected a dedicated group of
+              individuals for the EAGLOPEN 2026 startup team — bringing together
+              builders, researchers, and innovators ready to turn bold ideas
+              into real-world impact.
+            </p>
+            <div>
+              <a href="news.html#eaglopen-2026-startup" class="btn-primary"
+                >Read More
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== IMPACT STATS ===== -->
+    <section class="impact impact-compact fade-in" aria-label="Our impact in numbers">
+      <div class="container">
+        <div class="impact-grid stagger-children">
+          <div class="impact-cell">
+            <h3><span data-count="3" data-suffix="+">0</span></h3>
+            <p>Years of Impact</p>
+          </div>
+          <div class="impact-cell">
+            <h3><span data-count="100" data-suffix="+">0</span></h3>
+            <p>Students Trained</p>
+          </div>
+          <div class="impact-cell">
+            <h3><span data-count="1">0</span></h3>
+            <p>University Partner</p>
+          </div>
+          <div class="impact-cell">
+            <h3>National</h3>
+            <p>Program Reach</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ALGOLAB HIGHLIGHT ===== -->
+    <section class="algolab-highlight fade-in" aria-label="AlgoLab program highlight">
+      <div class="container highlight-grid">
+        <div class="highlight-text">
+          <span class="section-eyebrow section-eyebrow-inverse">Flagship Program</span>
+          <h2 class="section-title">EAGLOPEN AlgoLab</h2>
+          <p>
+            EAGLOPEN AlgoLab is a highly selective national program conducted
+            in partnership with ASTU. Fewer than 35 exceptional students across
+            Ethiopia receive world-class training in programming, algorithms,
+            and advanced computational thinking — the same rigor found at top
+            global institutions.
+          </p>
+
+          <ul class="highlight-points">
+            <li>
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              Fewer than 35 students selected nationally
+            </li>
+            <li>
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              Conducted in partnership with ASTU
+            </li>
+            <li>
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              World-class algorithmic &amp; AI curriculum
+            </li>
+          </ul>
+
+          <a href="algolab.html" class="btn-primary"
+            >Learn More
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+          ></a>
+        </div>
+
+        <div class="highlight-image highlight-image-slider">
+          <div class="highlight-slide active">
+            <img src="assets/images/programs/program1.png" alt="AlgoLab students during a training session" />
+          </div>
+          <div class="highlight-slide">
+            <img src="assets/images/programs/program2.png" alt="AlgoLab classroom at ASTU" />
+          </div>
+          <div class="highlight-slide">
+            <img src="assets/images/programs/program3.png" alt="AlgoLab student presenting a solution" />
+          </div>
+          <div class="highlight-slide">
+            <img src="assets/images/programs/program4.png" alt="AlgoLab program cohort" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESEARCH HIGHLIGHT ===== -->
+    <section class="research-highlight fade-in" aria-label="Research highlight">
+      <div class="container highlight-grid">
+        <div class="highlight-video-wrap">
+          <div class="highlight-video-layer">
+            <video
+              class="highlight-bg-video is-active"
+              src="assets/videos/researchgoog1.mp4"
+              muted
+              playsinline
+              autoplay
+              preload="auto"
+            ></video>
+            <video
+              class="highlight-bg-video"
+              src="assets/videos/researchgoog2.mp4"
+              muted
+              playsinline
+              preload="auto"
+            ></video>
+          </div>
+          <span class="video-live-badge">
+            <span class="video-live-dot" aria-hidden="true"></span>
+            From Our Lab
+          </span>
+        </div>
+
+        <div class="highlight-text">
+          <span class="section-eyebrow">Award-Winning Research</span>
+          <h2 class="section-title">Nationally Recognized Research</h2>
+          <p>
+            Our team has won the STEM Science and Engineering Fair and claimed
+            first place at the National Science and Engineering Competition —
+            proof that student-led research at EAGLOPEN meets the highest
+            standards of scientific rigor and real-world impact.
+          </p>
+
+          <div class="award-chips">
+            <span class="award-chip">
+              <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+              STEM Science &amp; Engineering Fair — Winner
+            </span>
+            <span class="award-chip">
+              <i class="fa-solid fa-medal" aria-hidden="true"></i>
+              National Science &amp; Engineering Competition — 1st Place
+            </span>
+          </div>
+
+          <a href="research.html" class="btn-primary"
+            >Explore Research
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTNERS ================= -->
+    <section class="partners fade-in" aria-label="Partners and recognition">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Trusted Collaboration</span>
+          <h2 class="section-title">Partners &amp; Recognition</h2>
+          <p class="partners-text">
+            EAGLOPEN proudly collaborates with leading academic and
+            technological institutions to deliver world-class programs and
+            empower the next generation of innovators.
+          </p>
+        </div>
+
+        <div class="partners-logos slide-in-left">
+          <div class="partner-card">
+            <img
+              src="assets/images/partners/astu.png"
+              alt="Adama Science and Technology University"
+            />
+            <span>Adama Science &amp; Technology University</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta-section fade-in" aria-label="Get involved">
+      <div class="container cta-content">
+        <h2>
+          Empowering Talent.<br />
+          Advancing Research.<br />
+          Shaping Africa&apos;s Future.
+        </h2>
+
+        <p>
+          Join a movement redefining what student-led science can achieve.
+          Whether you are a researcher, clinician, student, or institution —
+          there is a place for you at EAGLOPEN.
+        </p>
+
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn-primary hero-cta-glow"
+            >Get In Touch
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+          ></a>
+          <a href="about.html" class="btn-ghost">About EAGLOPEN</a>
+        </div>
+      </div>
+    </section>
+
+    <!------------- FOOTER ------------->
+<footer class="main-footer" aria-labelledby="footer-heading">
+      <div class="footer-signal" aria-hidden="true">
+        <span>Science</span><span>Technology</span><span>Open inquiry</span>
+      </div>
+      <div class="container footer-shell">
+        <section class="footer-opening">
+          <p class="footer-kicker">The next question starts here</p>
+          <h2 id="footer-heading">Build what<br />moves us <em>forward.</em></h2>
+          <a class="footer-cta" href="contact.html">
+            <span>Start a conversation</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </section>
+
+        <div class="footer-directory">
+          <div class="footer-identity">
+            <a class="footer-wordmark" href="index.html" aria-label="EAGLOPEN home">EAGLOPEN</a>
+            <p>Advancing Ethiopian science through rigorous research, elite training, and life-saving innovation.</p>
+            <p class="footer-origin"><span aria-hidden="true"></span>ASTU · Adama, Ethiopia</p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <div class="footer-nav-group">
+              <h3>Explore</h3>
+              <ul>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="algolab.html">AlgoLab</a></li>
+              </ul>
+            </div>
+            <div class="footer-nav-group">
+              <h3>Organization</h3>
+              <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="media.html">Media</a></li>
+              </ul>
+            </div>
+          </nav>
+
+          <div class="footer-contact">
+            <h3>Direct line</h3>
+            <a class="footer-email" href="mailto:info@eaglopen.org">info@eaglopen.org</a>
+            <p>For research, programs, media, and institutional collaboration.</p>
+            <p class="footer-social-note">Social channels <span>coming soon</span></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 EAGLOPEN Science &amp; Technology Organization</p>
+          <p>Built at ASTU · Open to the world</p>
+          <a href="index.html" aria-label="Return to EAGLOPEN home">Return to origin <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/gravity-lab.js"></script>
+
+    <!-- Hero + highlight sliders -->
+    <script>
+      // ===== HERO SLIDER (with dot navigation + auto-advance) =====
+      (() => {
+        const slides = document.querySelectorAll(".hero-slide");
+        const dots = document.querySelectorAll(".hero-dot");
+        if (!slides.length) return;
+
+        let currentSlide = 0;
+        let autoTimer = null;
+        const SLIDE_INTERVAL = 6000;
+
+        const goToSlide = (index) => {
+          slides[currentSlide].classList.remove("active");
+          dots[currentSlide]?.classList.remove("active");
+          currentSlide = index % slides.length;
+          slides[currentSlide].classList.add("active");
+          dots[currentSlide]?.classList.add("active");
+        };
+
+        const startAuto = () => {
+          clearInterval(autoTimer);
+          autoTimer = setInterval(
+            () => goToSlide(currentSlide + 1),
+            SLIDE_INTERVAL
+          );
+        };
+
+        dots.forEach((dot) => {
+          dot.addEventListener("click", () => {
+            goToSlide(parseInt(dot.dataset.slide, 10));
+            startAuto();
+          });
+        });
+
+        startAuto();
+      })();
+
+      // ===== ALGOLAB HIGHLIGHT IMAGE SLIDER =====
+      (() => {
+        const highlightSlides = document.querySelectorAll(".highlight-slide");
+        if (!highlightSlides.length) return;
+        let currentHighlight = 0;
+        setInterval(() => {
+          highlightSlides[currentHighlight].classList.remove("active");
+          currentHighlight = (currentHighlight + 1) % highlightSlides.length;
+          highlightSlides[currentHighlight].classList.add("active");
+        }, 5000);
+      })();
+
+      // ===== RESEARCH VIDEO CROSSFADE PLAYLIST =====
+      (() => {
+        const videoLayer = document.querySelector(".highlight-video-layer");
+        if (!videoLayer) return;
+
+        const videoElements = Array.from(
+          videoLayer.querySelectorAll(".highlight-bg-video")
+        );
+        if (videoElements.length < 2) return;
+
+        const playlist = [
+          "assets/videos/researchgoog1.mp4",
+          "assets/videos/researchgoog2.mp4",
+          "assets/videos/researchgoog3.mp4",
+        ];
+
+        const crossfadeDurationMs = 1400;
+        const crossfadeLeadSec = crossfadeDurationMs / 1000;
+        let activeElementIndex = 0;
+        let playlistIndex = 0;
+        let isSwitching = false;
+
+        const safePlay = (video) => {
+          const playPromise = video.play();
+          if (playPromise && typeof playPromise.catch === "function") {
+            playPromise.catch(() => {});
+          }
+        };
+
+        const loadVideo = (video, src) =>
+          new Promise((resolve) => {
+            if (video.getAttribute("src") === src && video.readyState >= 3) {
+              resolve();
+              return;
+            }
+            const onReady = () => {
+              video.removeEventListener("canplaythrough", onReady);
+              resolve();
+            };
+            video.addEventListener("canplaythrough", onReady);
+            if (video.getAttribute("src") !== src) {
+              video.setAttribute("src", src);
+              video.load();
+            }
+          });
+
+        const switchToNext = async () => {
+          if (isSwitching) return;
+          isSwitching = true;
+
+          const nextPlaylistIndex = (playlistIndex + 1) % playlist.length;
+          const currentVideo = videoElements[activeElementIndex];
+          const nextElementIndex = activeElementIndex === 0 ? 1 : 0;
+          const nextVideo = videoElements[nextElementIndex];
+
+          await loadVideo(nextVideo, playlist[nextPlaylistIndex]);
+          nextVideo.currentTime = 0;
+          nextVideo.classList.add("is-active");
+          safePlay(nextVideo);
+
+          window.setTimeout(() => {
+            currentVideo.classList.remove("is-active");
+            currentVideo.pause();
+            currentVideo.currentTime = 0;
+            activeElementIndex = nextElementIndex;
+            playlistIndex = nextPlaylistIndex;
+            isSwitching = false;
+          }, crossfadeDurationMs);
+        };
+
+        videoElements.forEach((video, index) => {
+          video.muted = true;
+          video.playsInline = true;
+
+          video.addEventListener("timeupdate", () => {
+            if (index !== activeElementIndex || isSwitching) return;
+            if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+            const remaining = video.duration - video.currentTime;
+            if (remaining <= crossfadeLeadSec && remaining > 0) {
+              switchToNext();
+            }
+          });
+
+          video.addEventListener("ended", () => {
+            if (index === activeElementIndex && !isSwitching) {
+              switchToNext();
+            }
+          });
+        });
+
+        videoElements[0].classList.add("is-active");
+        safePlay(videoElements[0]);
+      })();
+    </script>
+    
+  </body>
+</html>
+<!-- FABLE 5: I FINISHED THIS FILE -->
